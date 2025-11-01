@@ -1,3 +1,5 @@
+_this repo is part of [Stonks container](https://github.com/pachoR/stonks)_
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
